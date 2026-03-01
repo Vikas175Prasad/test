@@ -1,0 +1,119 @@
+.form-container {
+  max-width: 400px;
+  margin: 50px auto;
+  padding: 20px;
+  border: 1px solid #ddd;
+  border-radius: 8px;
+  box-shadow: 0 2px 4px rgba(0, 0, 0, 0.1);
+  font-family: Arial, sans-serif;
+}
+
+h1 {
+  text-align: center;
+  color: #333;
+  margin-bottom: 30px;
+}
+
+.form-group {
+  margin-bottom: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+label {
+  font-weight: bold;
+  margin-bottom: 8px;
+  color: #555;
+}
+
+input[type="datetime-local"] {
+  padding: 10px;
+  font-size: 14px;
+  border: 1px solid #ccc;
+  border-radius: 4px;
+  box-sizing: border-box;
+  transition: border-color 0.3s;
+}
+
+input[type="datetime-local"]:focus {
+  outline: none;
+  border-color: #007bff;
+  box-shadow: 0 0 5px rgba(0, 123, 255, 0.25);
+}
+
+.btn-submit {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 4px;
+  cursor: pointer;
+  transition: background-color 0.3s;
+  width: 100%;
+}
+
+.btn-submit:hover {
+  background-color: #0056b3;
+}
+
+.btn-submit:active {
+  background-color: #004085;
+}
+
+.success-message {
+  margin-top: 20px;
+  padding: 15px;
+  background-color: #d4edda;
+  border: 1px solid #c3e6cb;
+  border-radius: 4px;
+  color: #155724;
+}
+
+.success-message h3 {
+  margin-top: 0;
+  color: #155724;
+}
+
+.success-message p {
+  margin-bottom: 0;
+}
+
+/* removed material-specific styles; formly dropdown uses default styling */
+
+/* search panel styles for custom field */
+::ng-deep .search-panel {
+  max-height: 500px !important;
+}
+
+::ng-deep .mat-select-search-wrapper {
+  padding: 8px 16px;
+  border-bottom: 1px solid #e0e0e0;
+  background-color: #fff;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+}
+
+::ng-deep .mat-select-search-field {
+  padding: 0;
+  margin: 0;
+  width: 100%;
+}
+
+::ng-deep .mat-select-search-input {
+  font-size: 14px;
+  padding: 8px;
+}
+
+::ng-deep .no-results {
+  text-align: center;
+  color: #999;
+  padding: 20px 16px;
+}
+
+/* viewport styling for virtual scroll */
+::ng-deep .viewport {
+  height: 300px;
+  width: 100%;
+}
